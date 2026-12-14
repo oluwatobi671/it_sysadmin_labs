@@ -1,0 +1,14 @@
+# Images et disques de machines virtuelles
+*.iso
+*.vhd
+*.vhdx
+*.vdi
+*.vmdk
+*.ova
+
+# Secrets : à ne JAMAIS publier
+*.key
+*.pem
+*.env
+id_*
+passwords.txt
